@@ -1,0 +1,34 @@
+# Invoice Checker (Claude Code)
+
+**Demo video:** (add your Loom link here)
+
+## The problem
+Small businesses receive supplier invoices every week, and someone has to check each one against what was ordered. Mistakes such as a wrong price, an extra item, a total that doesn't add up or a double charge cost real money when nobody catches them.
+
+## What it does
+One command (`/checkinvoices`) reads every supplier invoice in the `invoices` folder and compares each line against `purchase_orders.csv`. For each invoice it produces:
+- a check report marked **Approve** or **Query with supplier**
+- the exact problems found (wrong price, wrong quantity, item not ordered, duplicate invoice, maths errors), with working shown
+- a polite query email to the supplier when there are problems
+- a summary table for the owner, with the total amount at risk
+
+## The review step
+Nothing is paid or sent automatically. A person reviews every report and decides what happens next.
+
+## How to run it
+1. Open this folder in VS Code with Claude Code.
+2. Put supplier invoices as .txt files in `invoices`.
+3. Type `/checkinvoices`.
+4. Review the files in `reports`, starting with `summary.md`.
+
+## Project files
+- `.claude/skills/checkinvoices/SKILL.md`: the routine's instructions and rules
+- `purchase_orders.csv`: what was ordered, at what price
+- `invoices/`: supplier invoices to check
+- `reports/`: check reports and summary.md, created by the routine
+
+## What I improved during testing
+- (add your fixes, for example: "The first version missed X, so I changed Y.")
+
+## Data
+All companies, people, invoices and prices are mock data. Kettle and Kiln Cafés and its suppliers are fictional.

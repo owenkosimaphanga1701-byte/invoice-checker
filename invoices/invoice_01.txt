@@ -1,0 +1,18 @@
+TAX INVOICE
+
+Supplier: Mountain Fold Roasters
+Email: accounts@mountainfoldroasters.example
+Invoice Number: INV-MF-0871
+Date: 6 January 2027
+Bill To: Kettle and Kiln Cafés
+PO Number: PO-2001
+
+Item                          Qty   Unit Price (ZAR)   Line Total (ZAR)
+Espresso Blend Beans 1kg       20             285.00           5,700.00
+Decaf Beans 1kg                 5             310.00           1,550.00
+
+Subtotal:                                                      7,250.00
+VAT (15%):                                                     1,087.50
+Total Due:                                                     8,337.50
+
+Payment terms: 30 days from invoice date.

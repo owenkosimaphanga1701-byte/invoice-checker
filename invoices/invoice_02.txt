@@ -1,0 +1,18 @@
+TAX INVOICE
+
+Supplier: Blue Kraal Dairy
+Email: billing@bluekraaldairy.example
+Invoice Number: BKD-30412
+Date: 7 January 2027
+Bill To: Kettle and Kiln Cafés
+PO Number: PO-2002
+
+Item                          Qty   Unit Price (ZAR)   Line Total (ZAR)
+Full Cream Milk 2L             60              34.90           2,094.00
+Oat Milk 1L                    24              41.00             984.00
+
+Subtotal:                                                      3,078.00
+VAT (15%):                                                       461.70
+Total Due:                                                     3,539.70
+
+Payment terms: 14 days from invoice date.

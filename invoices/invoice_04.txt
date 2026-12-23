@@ -1,0 +1,18 @@
+TAX INVOICE
+
+Supplier: Mountain Fold Roasters
+Email: accounts@mountainfoldroasters.example
+Invoice Number: INV-MF-0882
+Date: 11 January 2027
+Bill To: Kettle and Kiln Cafés
+PO Number: PO-2004
+
+Item                                  Qty   Unit Price (ZAR)   Line Total (ZAR)
+Single Origin Ethiopia Beans 1kg       10             365.00           3,650.00
+Espresso Blend Beans 1kg               10             285.00           2,850.00
+
+Subtotal:                                                              6,500.00
+VAT (15%):                                                               975.00
+Total Due:                                                             7,745.00
+
+Payment terms: 30 days from invoice date.

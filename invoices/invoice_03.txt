@@ -1,0 +1,20 @@
+TAX INVOICE
+
+Supplier: Greyrock Packaging
+Email: invoices@greyrockpackaging.example
+Invoice Number: GP-5583
+Date: 8 January 2027
+Bill To: Kettle and Kiln Cafés
+PO Number: PO-2003
+
+Item                                  Qty   Unit Price (ZAR)   Line Total (ZAR)
+Takeaway Cups 250ml (pack of 50)       40              68.00           2,720.00
+Cup Lids (pack of 50)                  40              39.00           1,560.00
+Paper Straws (pack of 100)             10              55.00             550.00
+Paper Napkins (pack of 100)            15              29.00             435.00
+
+Subtotal:                                                              5,265.00
+VAT (15%):                                                               789.75
+Total Due:                                                             6,054.75
+
+Payment terms: 30 days from invoice date.
