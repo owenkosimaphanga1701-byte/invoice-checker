@@ -4,6 +4,7 @@
 - **Date:** 13 January 2027
 - **PO number:** PO-2001
 - **Total:** R8,337.50
+- **Last checked:** 24 December 2026 (re-checked, findings unchanged)
 
 ## Problems found
 1. **Possible duplicate of invoice_01 (INV-MF-0871).** Invoiced R8,337.50, expected R0.00, because PO-2001 is already fully billed on INV-MF-0871.

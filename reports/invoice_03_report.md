@@ -4,6 +4,7 @@
 - **Date:** 8 January 2027
 - **PO number:** PO-2003
 - **Total:** R6,054.75
+- **Last checked:** 24 December 2026 (re-checked, findings unchanged)
 
 ## Problems found
 1. **Item not ordered: Paper Napkins (pack of 100).** Invoiced R435.00 (15 × R29.00), expected R0.00. This item is not on PO-2003.

@@ -4,6 +4,7 @@
 - **Date:** 11 January 2027
 - **PO number:** PO-2004
 - **Total:** R7,745.00
+- **Last checked:** 24 December 2026 (re-checked, findings unchanged)
 
 ## Problems found
 1. **Total does not add up.** Invoiced R7,745.00, expected R7,475.00.

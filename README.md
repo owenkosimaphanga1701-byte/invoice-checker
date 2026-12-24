@@ -17,11 +17,22 @@ Nothing is paid or sent automatically. A person reviews every report and decides
 
 ## How to run it
 1. Open this folder in VS Code with Claude Code.
-2. Put supplier invoices as .txt files in `invoices`.
+2. Put supplier invoices as .txt or .pdf files in `invoices`.
 3. Type `/checkinvoices`.
 4. Review the files in `reports`, starting with `summary.md`.
 
+## Running it automatically
+`python auto_check.py` checks the `invoices` folder and only runs the routine when a bill or purchase order is new or has changed. Windows Task Scheduler can run it every 15 minutes, so the reports appear without anyone typing a command.
+
+- Invoices come from outside, so the automatic run can't run commands, use the internet or reach connected accounts. It can only write to `reports`.
+- It confirms every invoice got a fresh report. If one is missing, it logs a failure and tries again next time.
+- The laptop must be on and signed in. The run history is in `.autocheck/log.txt`.
+
+To try it, copy `demo_invoice/invoice_06.pdf` into `invoices`.
+
 ## Project files
+- `auto_check.py`: the automatic check
+- `demo_invoice/`: a PDF invoice for trying the automatic check
 - `.claude/skills/checkinvoices/SKILL.md`: the routine's instructions and rules
 - `purchase_orders.csv`: what was ordered, at what price
 - `invoices/`: supplier invoices to check

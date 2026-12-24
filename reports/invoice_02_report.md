@@ -4,6 +4,7 @@
 - **Date:** 7 January 2027
 - **PO number:** PO-2002
 - **Total:** R3,539.70
+- **Last checked:** 24 December 2026 (re-checked, findings unchanged)
 
 ## Problems found
 1. **Wrong unit price: Full Cream Milk 2L.** Invoiced at R34.90, expected R32.50 (PO-2002).

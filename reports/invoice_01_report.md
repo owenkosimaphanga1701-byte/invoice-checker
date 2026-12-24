@@ -4,6 +4,7 @@
 - **Date:** 6 January 2027
 - **PO number:** PO-2001
 - **Total:** R8,337.50
+- **Last checked:** 24 December 2026 (re-checked, findings unchanged)
 
 ## Problems found
 None

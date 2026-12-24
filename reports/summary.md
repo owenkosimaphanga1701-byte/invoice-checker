@@ -1,6 +1,6 @@
 # Invoice check summary
 
-Checked on 24 December 2026. Nothing has been paid or sent.
+Last checked on 24 December 2026 (re-checked, findings unchanged). Nothing has been paid or sent.
 
 | Invoice | Supplier | Total | Decision | Problems |
 |---|---|---|---|---|
