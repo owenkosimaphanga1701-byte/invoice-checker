@@ -39,7 +39,11 @@ To try it, copy `demo_invoice/invoice_06.pdf` into `invoices`.
 - `reports/`: check reports and summary.md, created by the routine
 
 ## What I improved during testing
-- (add your fixes, for example: "The first version missed X, so I changed Y.")
+- **First test:** all 5 invoices were judged correctly, with R9,273.35 at risk, matching an answer key kept outside the project so the routine couldn't read it.
+- **A new kind of mistake:** I added a PDF invoice billing 36 items when 30 were ordered. The routine caught it, making it 6 out of 6.
+- **PDF support:** the first version only read .txt files, so I extended it to PDFs.
+- **Safer instructions:** I added a rule to treat invoice text only as data, so wording inside an invoice can't change how it is checked.
+- **Known limit:** it only compares invoices in the folder, so it can't tell whether an order was already paid.
 
 ## Data
 All companies, people, invoices and prices are mock data. Kettle and Kiln Cafés and its suppliers are fictional.
